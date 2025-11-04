@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classroom Seating</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <button id="addStudentBtn">Okuwçy goşmak</button>
+        <button id="addTableBtn">Parta goşmak</button>
+        <button id="dltTableBtn">Parta aýyrmak</button>
+        <button id="addHolidayBtn">Baýramçylyk goşmak</button>
+        <button id="dltHolidayBtn">Baýramçylyk aýyrmak</button>
+      </nav>
+    </header>
+
+    <main>
+      <div class="content-container">
+        <div id="student-menu" class="menu">
+          <h2>Okuwçylar</h2>
+          <ul id="student-list"></ul>
+        </div>
+
+        <div class="main-content">
+          <h1>Okuwçylaryň oturyş tertibi</h1>
+          <div id="classroom"></div>
+        </div>
+      </div>
+
+      <hr />
+      <div id="calendar-container">
+        <h2>Häzirki aý</h2>
+        <div id="calendar"></div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
